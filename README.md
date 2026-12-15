@@ -1,121 +1,78 @@
-# Rongze Ma | IT Project Portfolio
+# Rongze Ma | IT project portfolio
 
-Master of Information Technology candidate at Monash University, expected to graduate in December 2026.
+I completed my Master of Information Technology studies at Monash University in 2026. I’m based in Melbourne and looking for graduate roles and internships in business analysis and digital product delivery.
 
-I have professional experience in IT support and network maintenance, together with academic project experience in software development, cloud computing, mobile applications and data visualisation.
+[LinkedIn](https://www.linkedin.com/in/rongze-ma) · [Email](mailto:rongzema44@gmail.com) · [GitHub profile](https://github.com/rongzema44-ui)
 
-[LinkedIn](https://www.linkedin.com/in/rongze-ma) | [Email](mailto:rongzema44@gmail.com)
+## Selected university projects
 
-## Featured Projects
+| Project | What I worked on |
+| --- | --- |
+| [PlaceAhead 2050](#placeahead-2050) | Comparing three Victorian suburbs side by side |
+| [LoopLocal Melbourne](#looplocal-melbourne) | Turning recycling advice and event registration into testable user journeys |
+| [Greener AI Infrastructure](#greener-ai-infrastructure) | Comparing energy trends across countries and units of measurement |
+| [Aussie EcoLens](#aussie-ecolens) | Finding wildlife images by uploading a reference photo |
+| [RecycleRight](#recycleright) | Tracking recycling habits and keeping saved items in sync |
 
-### LoopLocal Melbourne - Community Recycling Platform (In Progress)
+## PlaceAhead 2050
 
-**August 2026 - Present | Individual FIT5032 project**
+**Front-end developer · Six-person team · FIT5120 · Completed October 2026**
 
-A Vue 3 and Vite application that helps Melbourne residents find waste-disposal guidance, discover community events and register as participants or volunteers.
+How can someone compare housing costs and access to services without switching between suburb profiles? I built the comparison page for our team’s Victorian liveability prototype.
 
-**Current work**
+- Translated Figma designs into a responsive view showing **up to three suburbs** across **ten indicators**, including school quality, public transport and access to healthcare.
+- Added a searchable selector with keyboard navigation and a message when a search returned no matches.
+- When a user picked a suburb that was already on screen, the two columns swapped places. This kept the comparison distinct without losing the previous selection.
 
-- Developing searchable, category-filtered waste guidance and event filters for type, language and availability.
-- Implementing participant and volunteer registration workflows with conditional validation.
-- Applying accessible error summaries, responsive layouts, automated testing and linting.
+The prototype labelled demonstration data so readers could distinguish sample values from observed results.
 
-**Technologies:** Vue 3, Vite, JavaScript, HTML/CSS and automated testing.
+*Vue 3 · TypeScript · Figma · Vite*
 
-**Source:** Private during active coursework; ownership remains under the Monash course account.
+## LoopLocal Melbourne
 
----
+**Individual project · FIT5032 · Completed October 2026**
 
-### SuburbPulse VIC - Housing & Liveability Analytics (In Progress)
+I designed a Melbourne recycling guide that connects residents with local activities. Three user personas and nine wireframes helped me map the steps from looking up an item to registering for an event.
 
-**August 2026 - Present | Frontend Developer | Six-person FIT5120 industry project**
+- Built filters for event type, language and available places. The registration form asks volunteers for a role and takes users to the first field that needs attention.
+- Wrote **16 automated tests** using the Node.js test runner to check registration, booking conflicts and recycling recommendations.
 
-A predictive analytics platform designed to help users explore and compare Victorian suburbs using forecast housing-affordability and liveability indicators.
+One booking rule illustrates how I translated a requirement into tests. A workshop ending at 2 pm and another starting at 2 pm can both be booked. A second workshop starting at 1:30 pm on the same day creates a conflict.
 
-**My role**
+*Vue 3 · JavaScript · Vite · Node.js*
 
-- Developing the React frontend for suburb search, comparison and liveability views.
-- Collaborating with teammates specialising in AI, IT, business information systems, cybersecurity and data science.
-- Providing flexible support beyond frontend tasks as project delivery needs change.
+## Greener AI Infrastructure
 
-**Planned platform architecture:** React, FastAPI, Python ETL, PostgreSQL/PostGIS and Victorian government open datasets.
+**Individual data analysis project · Completed June 2026**
 
-**Source:** Private team/coursework repository; a public source link will be considered after team permission and course completion.
+How did electricity demand and economic activity change in Australia and the United States? I combined data from the World Bank, IEA and AEMO to explore energy use, data centres and renewable infrastructure.
 
----
+- Cleaned and reconciled the data in Python. I set **2018 = 100** for selected measures so readers could compare growth rates across different units.
+- Built interactive D3.js charts and maps with country and year filters, and used Tableau to explore patterns.
+- Documented data sources, assumptions and the limits of illustrative map inputs in an Australian infrastructure planning brief.
 
-### Aussie EcoLens - Multi-Cloud Serverless Wildlife Platform
+*Python · pandas · D3.js · Tableau · GeoJSON*
 
-**April 2026 - June 2026 | Four-person team project**
+## Aussie EcoLens
 
-A multi-cloud serverless platform for uploading, automatically tagging, managing and querying wildlife images and videos across AWS and Google Cloud.
+**Front-end and API developer · Four-person team · Completed June 2026**
 
-**My contributions**
+I built the upload, search and notification interfaces for a wildlife media library and integrated Amazon Cognito sign-in.
 
-- Developed the React frontend and integrated AWS Cognito Hosted UI authentication.
-- Built the dashboard, upload, query, tag-management and notification interfaces.
-- Implemented the AWS query-by-file Lambda handler and connected it to a GCP Cloud Function.
-- Added Terraform environment configuration and local tests.
+For image search, my AWS Lambda function sent a reference image to Google Cloud for recognition, matched the returned tags against DynamoDB records and generated temporary S3 links to the results. I wrote **ten unit tests** with simulated cloud responses to check the search logic.
 
-**Technologies:** React, AWS Cognito, Lambda, API Gateway, S3, DynamoDB, Google Cloud Platform and Terraform.
+*React · TypeScript · AWS Lambda · DynamoDB · Google Cloud · Terraform*
 
-**Source:** Private team repository.
+## RecycleRight
 
----
+**Android developer · Four-person team · Completed May 2026**
 
-### RecycleRight - Waste Sorting and Recycling Assistant
+I developed the Favourites and Statistics screens for an Android recycling assistant. Users could filter saved items, undo a deletion and review weekly, monthly or all-time totals.
 
-**April 2026 - May 2026 | Four-person Android project**
+I built charts for category mix, sorting accuracy and progress towards a goal. I also traced a duplicate-key error to the way Firestore updates were written to the local Room database and fixed the conflict.
 
-An Android application that supports waste search and scanning, favourites, recycling statistics, reminders and personalised recycling guidance.
-
-**My contributions**
-
-- Built the Favourites screen with filtering, item creation, validation, date selection and undo deletion.
-- Developed the Statistics screen with Week, Month and All-Time filters.
-- Created animated pie and bar charts, sorting-accuracy indicators and goal progress.
-- Connected the screens to Room database data through ViewModels and reactive flows.
-- Diagnosed database and DAO integration issues and tested UI interactions.
-
-**Technologies:** Kotlin, Jetpack Compose, Room, Firebase, MVVM and Git.
-
-**Source:** Private team repository.
+*Kotlin · Jetpack Compose · Room · Firestore*
 
 ---
 
-### Greener AI Infrastructure - Interactive Data Visualisation
-
-**March 2026 - June 2026 | Individual project**
-
-An end-to-end data exploration and interactive narrative visualisation examining AI and data-centre electricity demand, economic growth and renewable-energy infrastructure in Australia and the United States.
-
-**Key work**
-
-- Cleaned, reshaped and integrated World Bank, IEA and AEMO data.
-- Performed data-quality checks and prepared CSV and GeoJSON datasets.
-- Built interactive trend charts, regression plots and geospatial visualisations.
-- Added filters, tooltips, onboarding and PNG export functionality.
-- Applied visual storytelling principles to communicate infrastructure recommendations.
-
-**Technologies:** Python, Pandas, NumPy, D3.js, JavaScript, HTML, CSS, Tableau and GeoJSON.
-
-## Technical Skills
-
-- **Programming:** Python, TypeScript, JavaScript, Java, Kotlin and SQL
-- **Frontend and Mobile:** React, Vue 3, Vite, Android and Jetpack Compose
-- **Backend and APIs:** FastAPI and REST APIs
-- **Cloud and DevOps:** AWS, Google Cloud Platform, Firebase, Docker, Kubernetes and Terraform
-- **Data and Quality:** Pandas, NumPy, D3.js, Tableau, Pytest and Locust
-- **Tools:** Git, GitHub, GitLab and Jupyter Notebook
-
-## Education
-
-**Monash University**  
-Master of Information Technology, expected December 2026
-
-**Anhui Institute of Information Technology**  
-Bachelor's degree in Software Engineering, 2018 - 2022
-
-## Career Interests
-
-I am seeking graduate and entry-level opportunities in Australia across software engineering, cloud engineering, frontend development and application support, with full-time availability from December 2026.
+These are academic projects. The summaries describe my own contributions. Course and team source repositories remain private.
