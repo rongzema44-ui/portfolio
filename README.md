@@ -8,13 +8,13 @@ I completed my Master of Information Technology studies at Monash University in 
 
 | Project | What I worked on |
 | --- | --- |
-| [PlaceAhead 2050](#placeahead-2050) | Comparing three Victorian suburbs side by side |
+| [PlaceAhead](#placeahead) | Comparing three Victorian suburbs side by side |
 | [LoopLocal Melbourne](#looplocal-melbourne) | Turning recycling advice and event registration into testable user journeys |
 | [Greener AI Infrastructure](#greener-ai-infrastructure) | Comparing energy trends across countries and units of measurement |
 | [Aussie EcoLens](#aussie-ecolens) | Finding wildlife images by uploading a reference photo |
 | [RecycleRight](#recycleright) | Tracking recycling habits and keeping saved items in sync |
 
-## PlaceAhead 2050
+## PlaceAhead
 
 **Front-end developer · Six-person team · FIT5120 · Completed October 2026**
 
